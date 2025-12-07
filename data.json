@@ -1,0 +1,73 @@
+{
+  "smart_cities": {
+    "domains": [
+      {
+        "category": "Schools",
+        "title": "Smart Cities – Schools",
+        "description": "Technology-enabled schools delivering safe, connected, and digitally enhanced education environments through smart classrooms, IoT systems, and data-driven administration.",
+        "features": [
+          "Smart classrooms and e-learning platforms",
+          "IoT-based attendance and occupancy tracking",
+          "Campus safety and CCTV surveillance",
+          "Energy, water, and waste management systems",
+          "GPS-enabled student transport tracking",
+          "Environmental monitoring sensors",
+          "Central administrative dashboards"
+        ],
+        "benefits": [
+          "Improved learning outcomes",
+          "Enhanced campus safety",
+          "Reduced energy and operational costs",
+          "Real-time performance monitoring",
+          "Healthier learning environments"
+        ],
+        "vision": "To build inclusive, technology-driven learning ecosystems that prepare students for digital futures."
+      },
+      {
+        "category": "Hospitals",
+        "title": "Smart Cities – Hospitals",
+        "description": "Smart hospitals integrate digital health systems, IoT monitoring, and AI diagnostics to improve patient safety, care quality, and day-to-day hospital operations.",
+        "features": [
+          "Electronic medical records and telemedicine",
+          "Real-time patient monitoring devices",
+          "Smart ambulance dispatch and GPS tracking",
+          "AI-assisted diagnostics and imaging",
+          "Automated building management systems",
+          "Energy optimization and waste tracking",
+          "Digital queue and patient flow management"
+        ],
+        "benefits": [
+          "Improved patient safety and care quality",
+          "Faster diagnosis and treatment",
+          "Reduced waiting times",
+          "Lower operational costs",
+          "Enhanced patient experience"
+        ],
+        "vision": "To create connected, patient-centered healthcare ecosystems accessible across smart cities."
+      },
+      {
+        "category": "Tourist Attractions",
+        "title": "Smart Cities – Tourist Attractions",
+        "description": "Digitally enhanced tourism destinations using smart ticketing, AR experiences, and IoT monitoring to deliver safe, immersive, and sustainable visitor journeys.",
+        "features": [
+          "QR-based ticketing and contactless access",
+          "Mobile apps and augmented reality guides",
+          "Real-time crowd monitoring systems",
+          "CCTV and emergency response integration",
+          "Environmental sensors and smart waste systems",
+          "Smart parking and transport connectivity",
+          "Tourism analytics dashboards"
+        ],
+        "benefits": [
+          "Enhanced visitor engagement",
+          "Reduced congestion and wait times",
+          "Improved tourist safety",
+          "Lower environmental impact",
+          "Optimized attraction operations",
+          "Increased tourism revenue efficiency"
+        ],
+        "vision": "To provide seamless, immersive, and sustainable tourism experiences while preserving cultural and natural heritage."
+      }
+    ]
+  }
+}
